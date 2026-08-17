@@ -6,8 +6,19 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		4D5A271E3031B9EE006AF413 /* klondkeApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4D5A271D3031B9EE006AF413 /* klondkeApp.swift */; };
+		4D5A27203031B9EE006AF413 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4D5A271F3031B9EE006AF413 /* ContentView.swift */; };
+		4D5A272C3031BB8F006AF413 /* Card.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4D5A272B3031BB8F006AF413 /* Card.swift */; };
+		4D5A27323031BC12006AF413 /* CardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4D5A27313031BC12006AF413 /* CardView.swift */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		4D5A271A3031B9EE006AF413 /* klondke.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = klondke.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		4D5A271D3031B9EE006AF413 /* klondkeApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = klondkeApp.swift; sourceTree = "<group>"; };
+		4D5A271F3031B9EE006AF413 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		4D5A272B3031BB8F006AF413 /* Card.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Card.swift; sourceTree = "<group>"; };
+		4D5A27313031BC12006AF413 /* CardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CardView.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -32,6 +43,10 @@
 		4D5A27113031B9EE006AF413 = {
 			isa = PBXGroup;
 			children = (
+				4D5A271D3031B9EE006AF413 /* klondkeApp.swift */,
+				4D5A27313031BC12006AF413 /* CardView.swift */,
+				4D5A271F3031B9EE006AF413 /* ContentView.swift */,
+				4D5A272B3031BB8F006AF413 /* Card.swift */,
 				4D5A271C3031B9EE006AF413 /* klondke */,
 				4D5A271B3031B9EE006AF413 /* Products */,
 			);
@@ -119,6 +134,10 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				4D5A27203031B9EE006AF413 /* ContentView.swift in Sources */,
+				4D5A272C3031BB8F006AF413 /* Card.swift in Sources */,
+				4D5A27323031BC12006AF413 /* CardView.swift in Sources */,
+				4D5A271E3031B9EE006AF413 /* klondkeApp.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
